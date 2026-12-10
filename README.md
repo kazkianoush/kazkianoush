@@ -1,4 +1,4 @@
-# Kaz Kianoush
+<img src="assets/banner.svg" alt="Kaz Kianoush" width="800">
 
 🎓 4th-year Computer Science student at UBC  
 💼 Software development intern at [FrontSeat](https://www.frontseat.io/) and the Max Planck Institute ([MPI](https://www.mpsd.mpg.de/en))

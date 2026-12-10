@@ -1,6 +1,12 @@
 # Hi, I'm Kaz
 
-I'm a software developer. I build full-stack web apps in JavaScript and TypeScript, and I also work on security and privacy projects in Python, such as USB security tooling and private messaging and notes apps. Some of my work is a CRM for law practices (`law-crm`). The rest is coursework in cryptography and machine learning.
+I'm a software developer. I build full-stack web apps in JavaScript and TypeScript, and I also work on security and privacy projects in Python, such as USB security tooling and private messaging and notes apps.
+
+### Selected work
+- [Frontseat](https://www.frontseat.io/)
+- Garfield, a paper by Alexander Marx and Sascha W. Epp
+- [VoteRecon](https://voter-recon-kaz.vercel.app/)
+- [Stoa](https://stoa-kazkianoushs-projects.vercel.app/)
 
 ### Tools I use
 ![Skills](https://skillicons.dev/icons?i=python,cpp,js,react,linux,git)

@@ -1,4 +1,6 @@
-![Typing](https://readme-typing-svg.demolab.com?lines=Hi,+I'm+Kaz;Software+developer;I+build+cool+stuff)
+# Hi, I'm Kaz
+
+I'm a software developer. I build full-stack web apps in JavaScript and TypeScript, and I also work on security and privacy projects in Python, such as USB security tooling and private messaging and notes apps. Some of my work is a CRM for law practices (`law-crm`). The rest is coursework in cryptography and machine learning.
 
 ### Tools I use
 ![Skills](https://skillicons.dev/icons?i=python,cpp,js,react,linux,git)
